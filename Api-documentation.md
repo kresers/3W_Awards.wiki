@@ -11,7 +11,7 @@ Rien de bien méchant il vous suffit de faire un php bin/console server:run
 1. Faire un npm start au lieu de ng serve --open
 Mais pourquoi ??
 Pour comprendre il faut allé dans le package.json et regardé le contenu de la section "script" -> start
-2. Vous pourrez maintenant accéder à l'api via http://localhost:4200/api
+2. Vous pourrez maintenant accéder à l'api via http://localhost:4200/administration/api
 
 exemple : http://localhost:4200/administration/api/user -> retourne tous les utilisateur sous format json
 
