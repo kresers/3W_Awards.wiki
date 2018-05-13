@@ -1,10 +1,6 @@
 # Introduction
 Dans ce wiki j'explique comment restreindre la lecture de certaine donné à certaine personne lors de l'apl d'une méthode de l'api! Car oui ! Moi Valentin REGNIER je n'ai pas le droit d'allé modifié les informations personnel de monsieur maxime Bordas ou même de lire certaine donné concernant son profil
 
-#Contexte
-
-On est dans le cas ou l'on veut consulter son profil. Uniquement l'utilisateur connecté peux accèder au donné.
-
 # Comment faire pour restreindre l'api à l'utilisateur courant ?
 
 C'est très simple, j'ai crée un service dans le dossier back/src/BackBundle/Providers/TokenAuthorization
