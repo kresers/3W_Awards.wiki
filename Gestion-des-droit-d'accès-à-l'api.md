@@ -1,5 +1,5 @@
 # Introduction
-Dans ce wiki j'explique comment restreindre la lecture de certaine donné à certaine personne lors de l'apl d'une méthode de l'api! Car oui ! Moi Valentin REGNIER je n'ai pas le droit d'allé modifié les informations personnel de monsieur maxime Bordas ou même de lire certaine donné concernant son profil
+Dans ce wiki j'explique comment restreindre la lecture de certaine donné à certaine personne lors de l'apl d'une méthode de l'api! Car oui ! Moi Valentin REGNIER je n'ai pas le droit d'allé modifié les informations personnel de monsieur maxime Bordas ou même de lire certaine données concernant son profil
 
 # Comment faire pour restreindre l'api à l'utilisateur courant ?
 
