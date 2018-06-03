@@ -17,3 +17,11 @@ Dans ce wiki j'explique comment afficher un loader un endroit x. De plus, je exp
 
 * `this.loaderService.display(false);` -> pour activer le loader` 
 * `this.loaderService.display(false);` -> pour desactiver le loader`
+
+3. Ecouter la valeur du loader
+
+`loaderService.status.subscribe((val: boolean) => {
+            this.showLoader = val;
+        });`
+
+_Cela peut servir pour le display du loader mais aussi pour faire disparaitre le contenu du component dans lequel nous nous trouvons le temps du chargement ;) _
